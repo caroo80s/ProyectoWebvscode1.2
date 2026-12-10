@@ -1,3 +1,5 @@
+linea agregada por carolina
+
 # Atelier · Academia de Baile
 
 Sitio web de una academia de **tango y ballet** en Medellín, hecho con **Bootstrap 5.3.9 descargado** (sin CDN).
